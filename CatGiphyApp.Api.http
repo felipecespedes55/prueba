@@ -1,0 +1,6 @@
+@CatGiphyApp.Api_HostAddress = http://localhost:5114
+
+GET {{CatGiphyApp.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
